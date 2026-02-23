@@ -1,0 +1,7 @@
+{
+  "name": "ejercicio-3-volumes",
+  "version": "1.0.0",
+  "description": "Demostración de datos efímeros vs persistentes",
+  "main": "index.js",
+  "dependencies": {}
+}

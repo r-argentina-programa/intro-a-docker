@@ -1,0 +1,9 @@
+{
+  "name": "my-api",
+  "version": "1.0.0",
+  "description": "API simple para ejercicio 4 Network y DNS",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

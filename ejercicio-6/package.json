@@ -1,0 +1,13 @@
+{
+  "name": "ejercicio-6-multistage",
+  "version": "1.0.0",
+  "description": "Demostración de Multi-Stage Build y Non-Root User",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "typescript": "*",
+    "vitest": "*"
+  }
+}
